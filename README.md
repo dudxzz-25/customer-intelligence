@@ -1,3 +1,37 @@
+# Customer Intelligence — RFM & Customer Segmentation
+
+[![CI](https://github.com/dudxzz-25/customer-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/dudxzz-25/customer-intelligence/actions/workflows/ci.yml)
+
+Convert transaction histories into interpretable customer groups using RFM analysis and K-Means.
+
+**Business use case:** CRM prioritization, retention analysis and customer value exploration.
+
+## What is implemented
+
+SQL-based recency, frequency and monetary measures; feature scaling, K-Means clustering, centroid-based business labels and CSV summaries.
+
+**Stack:** Python, Pandas, SQL, SQLite, scikit-learn.
+
+## Run locally
+
+From the repository root, with an activated Python virtual environment:
+
+```bash
+pip install -r requirements.txt
+python scripts/generate_data.py
+python src/segment.py
+python -m unittest discover -s tests -v
+```
+
+
+**Scope and limitations:** Synthetic data. Clusters are exploratory; validate stability and business impact before using them for campaigns.
+
+[Leia a documentação em português](#português-brasil)
+
+---
+
+## Português (Brasil)
+
 # Customer Intelligence
 
 <p align="center">
