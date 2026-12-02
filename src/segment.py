@@ -33,6 +33,10 @@ def calculate_rfm(db_path=DB):
 
 
 def segment_customers(rfm: pd.DataFrame, n_clusters=4):
+    if n_clusters != 4:
+        raise ValueError("Os quatro rótulos de negócio requerem n_clusters=4.")
+    if len(rfm) < n_clusters:
+        raise ValueError("Amostra insuficiente para segmentação.")
     features = ["recency", "frequency", "monetary", "avg_ticket"]
     scaler = StandardScaler()
     X = scaler.fit_transform(rfm[features])
