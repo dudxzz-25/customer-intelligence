@@ -128,3 +128,7 @@ python -m unittest discover -s tests -v
 Desenvolvido por **Eduardo de Toledo Dias**.
 
 [Portfólio](https://dudxzz-25.github.io/portfolio-web/) · [GitHub](https://github.com/dudxzz-25) · [LinkedIn](https://www.linkedin.com/in/eduardo-de-toledo-dias-880b9834b/)
+
+## Qualidade e limitações operacionais
+
+A segmentação usa quatro rótulos de negócio derivados dos centroides; o código rejeita configurações incompatíveis e amostras pequenas. Não interprete clusters como características fixas das pessoas. Use dados anonimizados e valide estabilidade e tamanho dos grupos antes de decisões comerciais.
